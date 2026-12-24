@@ -63,7 +63,7 @@ export const TAREAS = [
     notas: 'Desmontar y centrar/balancear en maestranza especializada. Verificar que el retén de salida de la caja de transferencia no tenga fugas.' },
   { id: 'amort-tras', titulo: 'Cambiar amortiguadores traseros', prioridad: 'media', categoria: 'Suspensión', zona: 'Eje trasero', pos: [-1.3, 0.78, -0.93], cara: [0, 0.3, -1], vista: 'costadoIzq',
     notas: 'Programar después de resolver los delanteros. Revisar también los bujes grandes del brazo trasero.' },
-  { id: 'luz-frontal', titulo: 'Reparar luz frontal (intensidad desigual)', prioridad: 'media', categoria: 'Eléctrico', zona: 'Foco delantero', pos: [2.25, 0.84, 0.6], cara: [1, 0.2, 0.2], vista: 'frente',
+  { id: 'luz-frontal', titulo: 'Reparar luz frontal (intensidad desigual)', prioridad: 'media', categoria: 'Eléctrico', zona: 'Foco delantero', pos: [2.27, 0.8, 0.6], cara: [1, 0.2, 0.2], vista: 'frente',
     notas: 'Una luz alumbra menos. Revisar ampolleta, conector/masa o pulir la mica.' },
   { id: 'nivel-aceite', titulo: 'Revisar nivel de aceite (mensual)', prioridad: 'preventivo', categoria: 'Preventivo', zona: 'Capó / motor', pos: [1.6, 1.2, 0.38], cara: [0.3, 1, 0], vista: 'techo', recurrente: 'nivel',
     notas: 'Medir con la varilla en frío y en terreno plano, para confirmar que no consume aceite tras el sellado reciente.' },
