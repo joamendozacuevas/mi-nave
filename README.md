@@ -1,16 +1,22 @@
 # Mi Nave · Gestor 3D de mantención — Honda CR-V 1999 (RD1)
 
-## Usar
-Abre `Mi-Nave.html` con doble clic. No necesita instalar nada, internet ni servidor.
-Los datos quedan en el navegador (`localStorage`): usa **Exportar** de vez en cuando como respaldo.
+## 🚗 [Abrir la app](https://joamendozacuevas.github.io/mi-nave/)
+**https://joamendozacuevas.github.io/mi-nave/**
 
-## Desarrollar
+Los datos quedan guardados en cada navegador: usa **Exportar** e **Importar** para respaldarlos o pasarlos a otro equipo.
+
+Cada `git push` a `main` vuelve a publicar la app (GitHub Actions).
+
+<details>
+<summary>Desarrollo local</summary>
+
 ```bash
 npm install
 npm run dev     # servidor local con recarga
 npm test        # lógica de recordatorios y respaldo
 npm run build   # genera dist/index.html (todo en un archivo)
 ```
+</details>
 
 ## Cómo está hecho
 | Archivo | Qué hace |
