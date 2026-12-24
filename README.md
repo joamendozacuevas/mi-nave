@@ -23,10 +23,11 @@ npm run build   # genera dist/index.html (todo en un archivo)
 |---|---|
 | `src/data.js` | Ficha, tareas y coordenadas de cada pin. **Aquí se agregan tareas.** |
 | `src/logic.js` | Fechas, recordatorios y validación del respaldo (sin React, con tests) |
-| `src/components/Car3D.jsx` | El auto: perfil lateral extruido + cajas y cilindros |
+| `src/components/Auto.jsx` | El modelo del auto: carrocería, vidrios, ruedas y mecánica |
+| `src/components/Car3D.jsx` | Escena 3D: cámara, luces, reflejos y pines |
 | `src/components/Tareas.jsx` | Lista, filtros, estados, costos y notas |
 
-- **Silueta:** se dibuja el costado en 2D (`THREE.Shape`, con los pasos de rueda como arcos) y se extruye al ancho del auto.
+- **Carrocería:** secciones transversales redondeadas puestas a lo largo del auto y unidas en una superficie suave (*loft*); los pasos de rueda salen de subir el piso de cada sección siguiendo un arco.
 - **Pines:** `<Html>` de drei pone un botón HTML en una coordenada 3D; se atenúa comparando hacia dónde mira el pin con la posición de la cámara (producto punto).
 - **Un solo archivo:** `vite-plugin-singlefile` incrusta el JS y el CSS en el HTML.
 
